@@ -1,5 +1,7 @@
 # Description
-The program takes user name and email as an input. It stores users info in a googlesheet. The flight requirements like desired destination and prizes are stored in another google sheet. It reads and writes google sheets using Google APIs and gspread module. The data of desired destinations are collected from an API to find cheapest routes. The data is converted into a message containing total cost, duration and flight exchanges. The message is e-mailed to all users in the spread sheet.
+The program takes the user's name and email as inputs, storing this information in a Google Sheet. Simultaneously, flight requirements like the desired destination and prices are stored in another Google Sheet. To interact with these sheets, the program uses Google APIs and the gspread module for reading and writing operations.
+
+Essential data about desired destinations is gathered through an Tequila API. This data is then cleaned and converted into a message containing details such as the total cost, duration, and flight exchanges. Finally, this message is emailed to all users listed in the spreadsheet.
 
 # Tools Used
 * Modules: Requests, Smtplib and Gspread
